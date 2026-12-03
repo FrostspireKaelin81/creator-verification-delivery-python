@@ -1,0 +1,19 @@
+# creator-verification-delivery-python
+
+> Python service that resends creator verification codes and surfaces delivery state for digital-asset release.
+
+## What this repository proves
+
+User outcome: A typed resend flow turns SMS delivery events into a clear subscriber and digital-asset decision.
+Use case: creator-verification-resend
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.resend`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_creator_verification.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
